@@ -21,6 +21,7 @@
       <span></span><span></span><span></span><span class="sr-only">打开导航</span>
     </button>
     <nav id="site-nav" class="site-nav" aria-label="主要导航">
+      <a href="#video">视频</a>
       <a href="#manifesto">信念</a>
       <a href="#biography">生平</a>
       <a href="#works">作品</a>
@@ -47,9 +48,19 @@
         <div class="scribble">conviction<br>is personal</div>
       </div>
 
-      <a class="scroll-cue" href="#manifesto">
+      <a class="scroll-cue" href="#video">
         <span>向下探索</span><i aria-hidden="true"></i>
       </a>
+    </section>
+
+    <section id="video" class="feature-video" aria-labelledby="video-title">
+      <div class="feature-video-inner">
+        <h2 id="video-title">视频</h2>
+        <video width="888" height="1524" controls playsinline preload="metadata" aria-labelledby="video-title">
+          <source src="assets/videos/homepage.mp4" type="video/mp4">
+          <a href="assets/videos/homepage.mp4">下载视频</a>
+        </video>
+      </div>
     </section>
 
     <section id="manifesto" class="manifesto section-pad">
@@ -144,7 +155,7 @@
     <p>An independent artist study · 2026</p>
   </footer>
 
-  <dialog class="lightbox" aria-label="作品大图查看器 ">
+  <dialog class="lightbox" aria-label="作品大图查看器">
     <button class="lightbox-close" type="button" aria-label="关闭">×</button>
     <button class="lightbox-nav prev" type="button" aria-label="上一张">←</button>
     <div class="lightbox-content"><img src="" alt=""><p></p></div>
